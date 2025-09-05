@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="VcsDirectoryMappings">
+<<<<<<< HEAD
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/File_Deduplicator" vcs="" />
+=======
+    <mapping directory="$PROJECT_DIR$/File_Deduplicator" vcs="Git" />
+>>>>>>> e72d41a7fed6f99ab01febf97074dfaa66668e4c
   </component>
 </project>
